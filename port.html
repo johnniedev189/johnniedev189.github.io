@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Ngugi Wanjagi - Software Developer Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(135deg, #007bff, #00c6ff);
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+        }
+        .section-title {
+            color: #007bff;
+            border-bottom: 3px solid #00c6ff;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+        .skill-card {
+            background: #ffffff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .skill-card:hover {
+            transform: translateY(-5px);
+        }
+        .project-card {
+            background: #ffffff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .project-card img {
+            max-width: 100%;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        footer {
+            background: #007bff;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        .contact-form {
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <h1>John Ngugi Wanjagi</h1>
+            <h4>Software Developer | SAP B1 Integration Specialist</h4>
+            <p>Building efficient, scalable solutions for business automation and data management.</p>
+        </div>
+    </header>
+
+    <!-- About Me Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <p>Hello! I'm John Ngugi Wanjagi, a passionate software developer with over 5 years of experience in creating robust web applications, integrating enterprise systems like SAP Business One, and optimizing business processes through custom software solutions. My expertise lies in full-stack development, API integrations, and database management. I've worked on projects for companies like Techbiz Infotech and Multitools, implementing systems that streamline sales orders, customer management, and inventory syncing. I thrive on solving complex problems, from debugging warehouse-branch mismatches in SAP to designing user-friendly interfaces with live search and dynamic tables. When not coding, I enjoy exploring new technologies and contributing to open-source projects.</p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="skill-card">
+                        <h5>Programming Languages</h5>
+                        <ul>
+                            <li>PHP (Expert in web development and API integrations)</li>
+                            <li>JavaScript (Dynamic UIs with real-time features)</li>
+                            <li>SQL (Complex queries for data retrieval and manipulation)</li>
+                            <li>Python (Scripting and automation)</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="skill-card">
+                        <h5>Frameworks & Tools</h5>
+                        <ul>
+                            <li>Bootstrap (Responsive and colorful UI designs)</li>
+                            <li>SAP Business One SDK (Custom integrations and modules)</li>
+                            <li>RESTful APIs (Building and consuming services)</li>
+                            <li>Git (Version control and collaboration)</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="skill-card">
+                        <h5>Other Expertise</h5>
+                        <ul>
+                            <li>Database Design (MySQL, schema optimization)</li>
+                            <li>UI/UX Design (Creative, user-friendly layouts with grids and collapsibles)</li>
+                            <li>Debugging & Optimization (Error handling, performance tuning)</li>
+                            <li>Document Generation (PDFs, reports, and presentations)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-5">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="project-card">
+                        <h5>Sales Order Creation System</h5>
+                        <p>A comprehensive PHP-based web application integrated with SAP Business One for creating and managing sales orders. Features include real-time customer search, dynamic item tables with collapsible rows, warehouse and branch selection, PDF generation, email notifications, and error handling for seamless syncing. Developed for Multitools to automate order processing, reducing manual errors and improving efficiency. Key achievements: Resolved branch-warehouse mismatches, implemented live search after one character, and added customer reference numbers.</p>
+                        <p><strong>Technologies:</strong> PHP, JavaScript, SQL, SAP B1 API, Bootstrap.</p>
+                        <img src="https://via.placeholder.com/600x300?text=Sales+Order+Screenshot" alt="Sales Order System Screenshot">
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="project-card">
+                        <h5>OceanGas Management Platform</h5>
+                        <p>An enterprise solution for gas supply chain management, featuring inventory tracking, order booking portals, and real-time data syncing with external systems. Built to handle high-volume transactions for SMEs, with customizable approval workflows and reporting tools. Integrated SAP B1 for accurate sales order processing, customer data fetching, and stock checks. Enhanced user experience with grid layouts, automatic field population, and expandable sections for scalability.</p>
+                        <p><strong>Technologies:</strong> PHP, MySQL, JavaScript, APIs, HTML/CSS.</p>
+                        <img src="https://via.placeholder.com/600x300?text=OceanGas+Platform" alt="OceanGas Platform Screenshot">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title">Contact Me</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <p>I'm always open to new opportunities and collaborations. Feel free to reach out!</p>
+                    <ul>
+                        <li><strong>Email:</strong> john.ngugi@example.com</li>
+                        <li><strong>Phone:</strong> +254-700-123-456</li>
+                        <li><strong>LinkedIn:</strong> linkedin.com/in/john-ngugi-wanjagi</li>
+                        <li><strong>GitHub:</strong> github.com/johnngugiwanjagi</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <div class="contact-form">
+                        <form>
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Name</label>
+                                <input type="text" class="form-control" id="name" placeholder="Your Name">
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" class="form-control" id="email" placeholder="Your Email">
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea class="form-control" id="message" rows="4" placeholder="Your Message"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 John Ngugi Wanjagi. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
